@@ -16,6 +16,7 @@
 !/.gitignore
 !/LICENSE
 !/README.md
+!/README.ko.md
 !/hacs.json
 !/pyproject.toml
 !/zensical.en.toml
